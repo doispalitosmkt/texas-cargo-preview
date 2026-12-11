@@ -1,0 +1,23 @@
+{
+  "name": "Texas Cargo",
+  "short_name": "Texas Cargo",
+  "description": "Empresa de agenciamento de cargas e consultoria de comércio exterior desde 1984, com sede em São Paulo (SP) e filial em Itajaí (SC). Atua em importação e exportação com parceiros nos principais polos comerciais do mundo e expertise no mercado asiático, em especial China e Índia.",
+  "lang": "pt-BR",
+  "start_url": "/texas-cargo-preview/",
+  "scope": "/texas-cargo-preview/",
+  "display": "browser",
+  "background_color": "#EDE8DD",
+  "theme_color": "#873D30",
+  "icons": [
+    {
+      "src": "/texas-cargo-preview/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/texas-cargo-preview/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}

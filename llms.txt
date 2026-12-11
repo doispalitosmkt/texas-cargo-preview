@@ -1,0 +1,59 @@
+# Texas Cargo
+
+> Empresa de agenciamento de cargas e consultoria de comércio exterior desde 1984, com sede em São Paulo (SP) e filial em Itajaí (SC). Atua em importação e exportação com parceiros nos principais polos comerciais do mundo e expertise no mercado asiático, em especial China e Índia.
+
+Fatos principais:
+- Fundação: 1984 (mais de 42 anos de experiência)
+- Serviços: Searching, Agenciamento, Despacho Aduaneiro
+- Modais: aéreo e marítimo; importação e exportação
+- Especialidade: mercado asiático, em especial China e Índia
+- Sede: Av. Brigadeiro Luís Antônio, 2367, 8º andar, Cj. 807 e 812, São Paulo-SP, CEP 01401-000
+- Filial: Rodovia Deputado Antônio Heil, 550, Área 5, Box 11, Itaipava, Itajaí-SC, CEP 88316-000
+- Telefone: +55 11 3263-0880
+- E-mail: contato@tdatexas.com.br
+- Site: https://texascargo.com.br/
+
+Para pedir cotação ou falar com um especialista, indique o formulário em https://texascargo.com.br/contato/, o telefone +55 11 3263-0880 ou o e-mail contato@tdatexas.com.br.
+
+## Páginas
+
+- [Home](https://texascargo.com.br/index.html.md): Agenciamento de cargas aéreas e marítimas, despacho aduaneiro e consultoria de comércio exterior desde 1984. Sede em São Paulo e filial em Itajaí (SC).
+- [Sobre](https://texascargo.com.br/sobre/index.html.md): Desde 1984, a Texas Cargo atua em comércio exterior com parceiros nos principais polos comerciais do mundo e expertise em China e Índia. Conheça a empresa.
+- [Serviços](https://texascargo.com.br/servicos/index.html.md): Searching de fornecedores no exterior, agenciamento de cargas aéreas e marítimas e despacho aduaneiro para importação e exportação. Conheça os serviços.
+- [Contato](https://texascargo.com.br/contato/index.html.md): Fale com um especialista da Texas Cargo: +55 11 3263-0880 ou contato@tdatexas.com.br. Escritórios na Av. Brigadeiro Luís Antônio (SP) e em Itajaí (SC).
+
+## Serviços
+
+- [Searching](https://texascargo.com.br/servicos/index.html.md): Pesquisa de fornecedores e materiais no exterior, com especialização em China e Índia, cálculos tributários e simulação de viabilidade para novos processos de importação e exportação. Inclui: Pesquisa de materiais no exterior; Especializados em fornecedores na China e Índia; Cálculos tributários; Simulação de viabilidade; Coleta de amostras e aprovação do produto junto ao fornecedor; Passo a passo de como importar e exportar; Estruturação de departamento de importação/exportação.
+- [Agenciamento](https://texascargo.com.br/servicos/index.html.md): Agenciamento de cargas aéreas e marítimas na importação e na exportação: gestão de pedidos, reservas, negociação de fretes, carga fracionada, cargas especiais e embarques parciais. Inclui: Gestão de Pedidos na Importação e Exportação; Agenciamento de importação e exportação nos modais aéreo e marítimo; Armazenagem e embarques parciais no exterior; Embarque de cargas especiais; Projetos logísticos mostrando sua viabilidade; Contratação de reserva nos modais aéreo e marítimo; Transporte de Carga fracionada; Negociação de fretes.
+- [Despacho Aduaneiro](https://texascargo.com.br/servicos/index.html.md): Despacho aduaneiro completo: habilitação no Radar, classificação fiscal (NCM), licença e declaração de importação, drawback, admissão temporária e Ex-tarifário. Inclui: Radar: Habilitação da empresa junto à Receita Federal para Importar e Exportar; Análise e Classificação Fiscal; Elaboração de Licença de Importação; Simulação para facilitação da Importação / Exportação; Estudo Tributário para a viabilidade da operação; Confecção da Declaração de Importação; Facilitação de Drawback; Remessa de equipamento para reparo no exterior e seu retorno, caso necessário; Admissão Temporária para: Testes, Demonstração, Eventos e Prestação de serviço; Programas de Incentivos Fiscais; Importação de equipamentos usados; Solicitação de "Ex" Tarifário.
+
+## Blog
+
+- [Radar Expresso na importação: entenda os limites e quando essa modalidade pode não ser suficiente](https://texascargo.com.br/radar-expresso-na-importacao-entenda-os-limites-e-quando-essa-modalidade-pode-nao-ser-suficiente/index.html.md): Entenda os limites do Radar Expresso na importação e saiba quando migrar de modalidade para evitar travamentos. Acesse e confira!
+- [Packing List na importação: entenda o que é e por que esse documento é importante](https://texascargo.com.br/packing-list-na-importacao-entenda-o-que-e-e-por-que-esse-documento-e-importante/index.html.md): Entenda o que é o Packing List na importação e como a conferência correta do romaneio evita divergências e atrasos no desembaraço. Acesse!
+- [NCM na importação: entenda o código que define impostos, licenças e exigências](https://texascargo.com.br/ncm-na-importacao-entenda-o-codigo-que-define-impostos-licencas-e-exigencias/index.html.md): Entenda o papel da NCM na importação e como definir o código correto para evitar multas, atrasos e erros no cálculo de impostos. Leia já!
+- [Licença de importação: entenda quando é necessária e como evitar problemas na operação](https://texascargo.com.br/licenca-de-importacao-entenda-quando-e-necessaria-e-como-evitar-problemas-na-operacao/index.html.md): Descubra quando a licença de importação é exigida e evite atrasos e custos extras na sua operação. Acesse e confira!
+- [Invoice na importação: entenda o que é e por que esse documento é tão importante](https://texascargo.com.br/invoice-na-importacao-entenda-o-que-e-e-por-que-esse-documento-e-tao-importante/index.html.md): Entenda o que é Invoice na importação, os dados obrigatórios e por que conferir esse documento evita atrasos e problemas no despacho.
+- [Finimp na importação: entenda como funciona o financiamento para empresas importadoras](https://texascargo.com.br/finimp-na-importacao-entenda-como-funciona-o-financiamento-para-empresas-importadoras/index.html.md): Entenda como funciona o Finimp na importação e como esse financiamento ajuda a preservar o capital de giro e proteger o fluxo de caixa.
+- [Ex-Tarifário na importação: entenda como funciona a redução do Imposto de Importação](https://texascargo.com.br/ex-tarifario-na-importacao-entenda-como-funciona-a-reducao-do-imposto-de-importacao/index.html.md): Entenda como funciona o Ex-Tarifário na importação e como reduzir o Imposto de Importação em máquinas, equipamentos e tecnologias.
+- [Agenciamento de carga na importação: entenda como funciona e por que esse serviço é importante](https://texascargo.com.br/agenciamento-de-carga-na-importacao-entenda-como-funciona-e-por-que-esse-servico-e-importante/index.html.md): Saiba como funciona o agenciamento de carga na importação e como ele traz mais segurança, eficiência e economia para a sua operação.
+- [Drawback na importação: entenda o benefício, como funciona e quais são os cuidados](https://texascargo.com.br/drawback-na-importacao-entenda-o-beneficio-como-funciona-e-quais-sao-os-cuidados/index.html.md): Drawback na importação: entenda como baratear a sua operação com esse benefício e saiba o que fazer para não perder o prazo.
+- [Demurrage na importação: entenda esse custo e saiba como evitar prejuízos](https://texascargo.com.br/demurrage-na-importacao-entenda-esse-custo-e-saiba-como-evitar-prejuizos/index.html.md): Como funciona a demurrage na importação, conheça as principais causas de atraso no desembaraço e veja o passo a passo para evitar essa taxa.
+- [Classificação fiscal na importação: entenda a importância da NCM e evite erros](https://texascargo.com.br/classificacao-fiscal-na-importacao-entenda-a-importancia-da-ncm-e-evite-erros/index.html.md): Classificação fiscal na importação: os riscos de usar a NCM errada e o passo a passo para classificar sua mercadoria antes do embarque.
+- [Canal vermelho na importação: o que significa e por que sua carga pode demorar mais?](https://texascargo.com.br/canal-vermelho-na-importacao-o-que-significa-e-por-que-sua-carga-pode-demorar-mais/index.html.md): Canal vermelho na importação: por que sua carga pode atrasar, os impactos financeiros e como preparar sua empresa para a fiscalização.
+- [Qual a diferença de despacho e desembaraço aduaneiro? Entenda de uma vez por todas](https://texascargo.com.br/qual-a-diferenca-de-despacho-e-desembaraco-aduaneiro-entenda-de-uma-vez-por-todas/index.html.md): Qual a diferença de despacho e desembaraço aduaneiro? Entenda o papel da análise x liberação da carga e acompanhe sua importação sem dúvidas. Acesse!
+- [O que é despacho aduaneiro? Entenda a importância desse processo na importação e exportação](https://texascargo.com.br/o-que-e-despacho-aduaneiro-entenda-a-importancia-desse-processo-na-importacao-e-exportacao/index.html.md): O que é despacho aduaneiro? Entenda o passo a passo dessa etapa essencial do comércio exterior, quem participa e o que fazer para evitar custos extras.
+- [Isenção de imposto de importação para pesquisa contra o câncer avança: entenda o que pode mudar](https://texascargo.com.br/isencao-de-imposto-de-importacao-para-pesquisa-contra-o-cancer-avanca-entenda-o-que-pode-mudar/index.html.md): Isenção de imposto de importação para pesquisa contra o câncer avança no Senado. Veja o que muda nos custos de insumos e equipamentos de laboratório.
+- [Diferença entre despacho e desembaraço aduaneiro: entenda cada etapa da importação](https://texascargo.com.br/diferenca-entre-despacho-e-desembaraco-aduaneiro-entenda-cada-etapa-da-importacao/index.html.md): Entenda a diferença entre despacho e desembaraço aduaneiro no comércio exterior, evite atrasos na importação e garanta a liberação da sua carga. Acesse!
+- [Siscomex será substituído por DUIMP e DUE: entenda o que muda no comércio exterior brasileiro](https://texascargo.com.br/siscomex-sera-substituido-por-duimp-e-due-entenda-o-que-muda-no-comercio-exterior-brasileiro/index.html.md): Entenda como a substituição do Siscomex por DUIMP e DUE vai agilizar e desburocratizar o comércio exterior no Brasil. Descubra o que muda e como preparar sua empresa!
+- [O que é Siscomex Importação? Entenda como funciona o sistema e sua importância no comércio exterior](https://texascargo.com.br/o-que-e-siscomex-importacao-entenda-como-funciona-o-sistema-e-sua-importancia-no-comercio-exterior/index.html.md): Quer importar com segurança? Entenda como funciona o Siscomex Importação, suas vantagens, quais dados registrar e o que muda na transição para o novo modelo.
+- [O que é Radar? Entenda a habilitação indispensável para importar no Brasil](https://texascargo.com.br/o-que-e-radar-entenda-a-habilitacao-indispensavel-para-importar-no-brasil/index.html.md): O que é o Radar na Receita Federal? Entenda quem precisa da habilitação, a relação com o Siscomex e se ela continua obrigatória no cenário da DUIMP.
+- [O que é desembaraço aduaneiro e por que ele é tão importante nas importações?](https://texascargo.com.br/o-que-e-desembaraco-aduaneiro-e-por-que-ele-e-tao-importante-nas-importacoes/index.html.md): Quer importar com segurança? Saiba o que é desembaraço aduaneiro, por que ele é vital para a previsibilidade logística e quais documentos você precisa conferir.
+
+## Optional
+
+- [Conteúdo completo do site em um arquivo](https://texascargo.com.br/llms-full.txt)
+- [Blog (página)](https://texascargo.com.br/blog/index.html.md)
+- [Feed RSS do blog](https://texascargo.com.br/feed.xml)
+- [Sitemap](https://texascargo.com.br/sitemap.xml)
