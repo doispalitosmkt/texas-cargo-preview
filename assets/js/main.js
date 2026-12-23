@@ -36,26 +36,26 @@
   const header = $('[data-header]');
   let lastY = 0;
   let menuOpen = false;
+  // Cor do header conforme a seção que está atrás dele, medida na hora: vale também com a seção de rolagem lateral, que fica presa na tela.
+  const surfaces = $$('[data-surface]');
+  const setTone = (surface) => header?.classList.toggle('on-dark', surface !== 'light');
+  setTone(document.body.dataset.headerTone === 'dark' ? 'dark' : 'light');
+  const updateTone = () => {
+    const y = header.offsetHeight / 2;
+    const behind = surfaces.filter((sec) => { const r = sec.getBoundingClientRect(); return r.top <= y && r.bottom > y; }).pop();
+    if (behind) setTone(behind.dataset.surface);
+  };
   const onScroll = (y) => {
     if (!header) return;
+    updateTone();
     header.classList.toggle('is-scrolled', y > 24);
+    header.classList.toggle('past-hero', y > 240);
     if (!menuOpen) header.classList.toggle('is-hidden', y > lastY && y > 240);
     lastY = y;
   };
   if (lenis) lenis.on('scroll', ({ scroll }) => onScroll(scroll));
   else addEventListener('scroll', () => onScroll(scrollY), { passive: true });
   onScroll(scrollY);
-
-  const setTone = (surface) => header?.classList.toggle('on-dark', surface !== 'light');
-  setTone(document.body.dataset.headerTone === 'dark' ? 'dark' : 'light');
-  if (hasGSAP) {
-    $$('[data-surface]').forEach((sec) => {
-      ScrollTrigger.create({
-        trigger: sec, start: () => `top top+=${(header?.offsetHeight || 80) / 2}`, end: () => `bottom top+=${(header?.offsetHeight || 80) / 2}`,
-        onToggle: (self) => self.isActive && setTone(sec.dataset.surface),
-      });
-    });
-  }
 
   /* ---------- Menu ---------- */
   const burger = $('[data-burger]');
@@ -377,7 +377,12 @@
       if (window.SplitText) {
         const split = SplitText.create(heroTitle, { type: 'lines,words,chars', mask: 'lines', linesClass: 'line', wordsClass: 'hw' });
         gsap.set(heroTitle, { visibility: 'visible' });
-        tl.from(split.chars, { yPercent: 120, rotate: 6, duration: 1.3, ease: 'expo.out', stagger: 0.022 }, 0);
+        // Na Home, ao terminar volta a ser texto normal: o título tem duas ou três linhas conforme a largura da janela.
+        const isHome = heroTitle.classList.contains('hero-home__title');
+        tl.from(split.chars, {
+          yPercent: 120, rotate: 6, duration: 1.3, ease: 'expo.out', stagger: 0.022,
+          onComplete: () => { if (isHome) { split.revert(); heroTitle.style.visibility = 'visible'; } },
+        }, 0);
       } else {
         gsap.set(heroTitle, { visibility: 'visible' });
       }
@@ -391,20 +396,16 @@
   if (band) {
     const clip = $('.hero-band__clip', band);
     const img = $('img', clip);
-    gsap.matchMedia().add({ desk: '(min-width: 761px)', mob: '(max-width: 760px)' }, (ctx) => {
-      const x = ctx.conditions.desk ? 22 : 5;
-      const r = ctx.conditions.desk ? 400 : 28;
-      gsap.fromTo(clip, { clipPath: `inset(0% ${x}% 0% ${x}% round ${r}px)` }, {
-        clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none',
-        scrollTrigger: { trigger: band, start: 0, end: 'top 12%', scrub: true },
-      });
+    // Começa alinhada com o conteúdo e vai até as bordas da tela.
+    const wrap = $('.hero-home .wrap');
+    gsap.fromTo(clip, { clipPath: () => { const x = wrap.getBoundingClientRect().left; return `inset(0px ${x}px 0px ${x}px round 28px)`; } }, {
+      clipPath: 'inset(0px 0px 0px 0px round 0px)', ease: 'none',
+      scrollTrigger: { trigger: band, start: 0, end: 'top 12%', scrub: true, invalidateOnRefresh: true },
     });
     gsap.fromTo(img, { scale: 1.18, yPercent: -6 }, { scale: 1, yPercent: 6, ease: 'none', scrollTrigger: { trigger: band, start: 0, end: 'bottom top', scrub: true } });
     const title = $('.hero-home__title');
     if (title) gsap.to(title, { yPercent: -18, opacity: 0.25, ease: 'none', scrollTrigger: { trigger: band, start: 0, end: 'top 12%', scrub: true } });
   }
-  const mapBg = $('.hero-home__map');
-  if (mapBg) gsap.to(mapBg, { yPercent: 18, ease: 'none', scrollTrigger: { trigger: mapBg.parentElement, start: 'top top', end: 'bottom top', scrub: true } });
 
   /* ---------- Heros internos: parallax ---------- */
   const pageHero = $('.page-hero');

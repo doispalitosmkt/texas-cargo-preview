@@ -213,6 +213,9 @@ html.menu-open .site-header .brand__logo { background: var(--sand); }
 
 .header-actions { display: flex; align-items: center; gap: 12px; }
 .header-cta { --btn-icon-bg: var(--brick); }
+/* Na Home, o botão do header só entra depois que o do hero sai da tela (classe .past-hero, main.js) */
+.page-home .header-cta { max-width: 260px; transition: max-width .6s var(--ease), padding .6s var(--ease), margin .6s var(--ease), opacity .4s var(--ease), visibility .4s, color .5s var(--ease); }
+.page-home .site-header:not(.past-hero) .header-cta { max-width: 0; padding-inline: 0; margin-left: -12px; opacity: 0; visibility: hidden; }
 .site-header.on-dark .header-cta { --btn-bg: var(--sand); --btn-fg: var(--ink); --btn-hover: var(--white); --btn-hover-fg: var(--ink); }
 
 .lang { position: relative; }
@@ -233,6 +236,10 @@ html.menu-open .site-header .brand__logo { background: var(--sand); }
 html.menu-open .burger__lines span:first-child { transform: translateY(3.25px) rotate(45deg); }
 html.menu-open .burger__lines span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
 
+@media (min-width: 1101px) {
+  .site-header__inner { display: grid; grid-template-columns: 1fr auto 1fr; }
+  .header-actions { justify-self: end; }
+}
 @media (max-width: 1100px) {
   .nav, .header-cta { display: none; }
   .burger { display: inline-flex; }
@@ -242,7 +249,6 @@ html.menu-open .burger__lines span:last-child { transform: translateY(-3.25px) r
 /* Menu em tela cheia */
 .menu { position: fixed; inset: 0; z-index: 55; color: var(--sand); visibility: hidden; }
 .menu__bg { position: absolute; inset: 0; background: var(--brick); clip-path: inset(0 0 100% 0); }
-.menu__bg::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: url(/texas-cargo-preview/assets/img/textura-listras.webp) center bottom / cover no-repeat; opacity: .8; }
 .menu__inner { position: relative; height: 100%; padding-top: calc(var(--header-h) + 4vh); padding-bottom: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; overflow-y: auto; }
 .menu__list { display: grid; gap: 0; }
 .menu__link { display: flex; align-items: flex-start; gap: 14px; overflow: hidden; }
@@ -259,40 +265,50 @@ html.menu-open .burger__lines span:last-child { transform: translateY(-3.25px) r
 
 /* ---------- Home: hero ---------- */
 .hero-home { position: relative; min-height: 100svh; padding-top: calc(var(--header-h) + clamp(20px, 5vh, 64px)); padding-bottom: clamp(32px, 6vh, 72px); display: flex; flex-direction: column; overflow: hidden; }
-.hero-home__map { position: absolute; inset: 0 0 auto; height: 92%; background: url(/texas-cargo-preview/assets/img/mapa-rede.webp) 50% 20% / cover no-repeat; opacity: .2; -webkit-mask-image: linear-gradient(180deg, #000 10%, transparent 88%); mask-image: linear-gradient(180deg, #000 10%, transparent 88%); pointer-events: none; }
 .hero-home__head { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(18px, 3.5vh, 40px); color: var(--brick); }
 .hero-home__places { font-size: .8125rem; font-weight: 500; letter-spacing: .04em; color: var(--muted); }
 .hero-home__title { position: relative; color: var(--ink); }
 .hero-home__title .hl { display: block; }
-.hero-home__title .hl--end { text-align: right; }
 .hero-home__title em { color: var(--brick); }
 .hero-home__row { position: relative; }
 .hero-home__title .line-mask { padding-right: .14em; }
 .hero-home__aside { position: relative; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px 48px; margin-top: clamp(22px, 3.6vh, 44px); padding-top: clamp(18px, 2.6vh, 28px); border-top: 1px solid var(--line); }
 .hero-home__aside p { max-width: 34ch; font-size: clamp(1rem, 1.15vw, 1.125rem); line-height: 1.55; color: var(--muted); }
 
-.hero-band { position: relative; margin-top: clamp(28px, 5vh, 64px); height: clamp(230px, 30vw, 540px); }
-.hero-band__clip { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0% 22% 0% 22% round 400px); background: var(--petrol); will-change: clip-path; }
+.hero-band { --band-x: max(var(--gutter), calc(50% - var(--maxw) / 2)); position: relative; margin-top: clamp(28px, 5vh, 64px); height: clamp(230px, 30vw, 540px); }
+.hero-band__clip { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 var(--band-x) round var(--radius)); background: var(--petrol); will-change: clip-path; }
+.hero-band__clip::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(180deg, transparent, rgba(17, 34, 46, .6)); pointer-events: none; }
 .hero-band__clip img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; transform-origin: 50% 50%; }
-.hero-band__tags { position: absolute; left: 0; right: 0; bottom: 18px; display: flex; justify-content: space-between; padding-inline: var(--gutter); color: var(--sand); font-size: .75rem; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; pointer-events: none; }
+.hero-band__tags { position: absolute; z-index: 1; left: 0; right: 0; bottom: 22px; display: flex; justify-content: space-between; padding-inline: calc(var(--band-x) + 28px); color: var(--sand); font-size: .75rem; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; pointer-events: none; }
 
-.badge-rotate { position: absolute; right: 23%; top: 0; z-index: 2; width: clamp(108px, 10vw, 156px); aspect-ratio: 1; transform: translateY(-50%); border-radius: 50%; background: var(--brick); color: var(--sand); display: grid; place-items: center; box-shadow: 0 20px 50px -20px rgba(110, 47, 37, .6); }
+.badge-rotate { position: absolute; right: var(--gutter); top: 0; z-index: 2; width: clamp(108px, 10vw, 156px); aspect-ratio: 1; transform: translateY(-50%); border-radius: 50%; background: var(--brick); color: var(--sand); display: grid; place-items: center; box-shadow: 0 20px 50px -20px rgba(110, 47, 37, .6); }
 .badge-rotate__ring { position: absolute; inset: 6%; animation: spin 22s linear infinite; }
 .badge-rotate__ring text { fill: currentColor; font-size: 8.4px; font-weight: 600; letter-spacing: 2.45px; text-transform: uppercase; }
 .badge-rotate .mission__mark { position: relative; width: 34%; margin: 0; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-@media (max-width: 900px) {
-  .hero-home__title .hl--end { text-align: left; }
+/* Computador: título em duas linhas e a foto preenchendo o resto da primeira tela */
+@media (min-width: 901px) {
+  .hero-home { min-height: min(100svh, 68vw); padding-top: calc(var(--header-h) + clamp(10px, 2.2vh, 32px)); padding-bottom: clamp(20px, 3.4vh, 36px); }
+  .hero-home__head { margin-bottom: clamp(14px, 2.6vh, 28px); }
+  .hero-home__title { font-size: min(6.9vw, 7.1rem); }
+  .hero-home__title .hl { display: inline; }
+  .hero-home__title .hl--end { display: block; }
+  .hero-band { flex: 1 1 auto; height: auto; min-height: clamp(230px, 20vw, 420px); margin-top: clamp(24px, 4.4vh, 48px); }
+  .badge-rotate { right: calc(var(--band-x) + 4vw); top: 50%; }
+}
+@media (min-width: 1200px) {
+  .hero-home__row { display: grid; }
+  .hero-home__row > * { grid-area: 1 / 1; }
+  .hero-home__aside { align-self: end; justify-self: end; flex-wrap: nowrap; gap: 40px; margin: 0; padding: 0; border: 0; }
+  .hero-home__aside p { max-width: 400px; font-size: 1rem; text-wrap: balance; }
 }
 @media (max-width: 760px) {
   .hero-home { min-height: auto; }
   .hero-home__title { font-size: 11.6vw; }
   .hero-home__head { flex-wrap: wrap; }
   .hero-band { height: 62vw; }
-  .hero-band__clip { clip-path: inset(0% 5% 0% 5% round 28px); }
   .hero-band__tags { display: none; }
-  .badge-rotate { right: var(--gutter); }
 }
 
 /* ---------- Home: intro ---------- */
@@ -389,14 +405,9 @@ html.menu-open .burger__lines span:last-child { transform: translateY(-3.25px) r
 .parallax-wrap img { width: 100%; height: 100%; object-fit: cover; }
 .commit__media { aspect-ratio: 680 / 430; }
 .commit__list { grid-column: 7 / -1; border-top: 1px solid var(--line); }
-.commit__item { position: relative; display: grid; grid-template-columns: clamp(48px, 6vw, 88px) 1fr auto; align-items: center; gap: 16px; padding-block: clamp(22px, 2.8vw, 40px); border-bottom: 1px solid var(--line); font-size: clamp(1.3rem, 2.3vw, 2.2rem); font-weight: 500; letter-spacing: -.03em; line-height: 1.15; transition: color .5s var(--ease); }
-.commit__item::before { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--brick); transform: scaleX(0); transform-origin: left; transition: transform .8s var(--ease); }
-.commit__item:hover { color: var(--brick); }
-.commit__item:hover::before { transform: scaleX(1); }
-.commit__num { font-size: .8125rem; font-weight: 600; letter-spacing: .2em; color: var(--brick); }
-.commit__check { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; box-shadow: inset 0 0 0 1px var(--line); transition: background-color .5s var(--ease), box-shadow .5s; }
-.commit__check svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
-.commit__item:hover .commit__check { background: var(--brick); color: var(--sand); box-shadow: none; }
+.commit__item { position: relative; display: grid; grid-template-columns: auto 1fr; align-items: start; gap: clamp(16px, 1.8vw, 28px); padding-block: clamp(22px, 2.8vw, 40px); border-bottom: 1px solid var(--line); font-size: clamp(1.3rem, 2.3vw, 2.2rem); font-weight: 500; letter-spacing: -.03em; line-height: 1.15; }
+.commit__check { display: grid; place-items: center; height: 1.15em; color: var(--brick); }
+.commit__check svg { width: 1em; fill: none; stroke: currentColor; stroke-width: 2; }
 @media (max-width: 900px) { .commit__aside, .commit__list { grid-column: 1 / -1; position: static; } .commit__list { margin-top: 32px; } }
 
 /* ---------- Heros internos (Sobre, Serviços) ---------- */
@@ -655,15 +666,12 @@ html.menu-open .burger__lines span:last-child { transform: translateY(-3.25px) r
 @media (max-width: 1023px) { .article-aside { grid-column: 1 / -1; order: 2; } .article-aside__sticky { position: static; } .toc { display: none; } .prose { grid-column: 1 / -1; } }
 .article-cta { padding-bottom: var(--space-l); }
 .article-cta__box { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px; padding: clamp(32px, 5vw, 72px); border-radius: var(--radius); background: var(--brick); color: var(--sand); }
-.article-cta__box::after { content: ""; position: absolute; inset: auto 0 0; height: 60%; background: url(/texas-cargo-preview/assets/img/textura-listras.webp) center bottom / cover; opacity: .9; pointer-events: none; }
-.article-cta__box > * { position: relative; z-index: 1; }
 .article-cta__box .h2 { font-size: clamp(2rem, 4.4vw, 4.25rem); max-width: 14em; }
 .related { padding-top: 0; }
 .related__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: clamp(28px, 3.5vw, 48px); }
 
 /* ---------- Rodapé ---------- */
 .site-footer { position: relative; overflow: hidden; background: var(--brick); color: var(--sand); padding-top: var(--space-xl); }
-.site-footer__texture { position: absolute; inset: auto 0 0; height: 70%; background: url(/texas-cargo-preview/assets/img/textura-listras.webp) center bottom / cover no-repeat; pointer-events: none; }
 .site-footer .wrap { position: relative; }
 .footer-cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 16px 32px; padding-bottom: var(--space-l); border-bottom: 1px solid var(--line-light); }
 .footer-cta .eyebrow { grid-column: 1 / -1; opacity: .8; }
@@ -712,7 +720,8 @@ html.menu-open .burger__lines span:last-child { transform: translateY(-3.25px) r
 .motion [data-hero-fade] { opacity: 0; transform: translateY(24px); }
 .motion [data-reveal-img] { clip-path: inset(100% 0% 0% 0%); }
 .line { padding-bottom: .06em; margin-bottom: -.06em; }
-.line-mask { padding-bottom: .08em; margin-bottom: -.08em; }
+.line-mask { padding-bottom: .22em; margin-bottom: -.22em; } /* folga para g, p, q e ç não serem cortados */
+.hero-home__title { font-kerning: none; } /* evita um pulo quando o título volta a ser texto normal */
 
 /* ---------- Google Tradutor (seletor de idioma) ---------- */
 .goog-te-banner-frame, .skiptranslate > iframe, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
